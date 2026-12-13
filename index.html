@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bucket Storage - Institusi Pendidikan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- KIRI: daftar bucket -->
+    <aside class="sidebar">
+      <h2>Bucket Storage</h2>
+
+      <button id="btnBuatBucket">Buat bucket</button>
+      <div class="form-baru">
+        <input id="inputBucketBaru" type="text" placeholder="nama-bucket">
+        <button id="simpanBucketBaru">Simpan</button>
+      </div>
+
+      <ul id="daftarBucket"></ul>
+      <p id="total"></p>
+    </aside>
+
+    <!-- KANAN: isi bucket -->
+    <main class="main">
+      <div class="toolbar">
+        <h3 id="namaBucket">Pilih bucket dulu</h3>
+        <input id="cari" type="text" placeholder="Cari folder atau file...">
+        <input id="inputFolderBaru" type="text" placeholder="nama-folder">
+        <button id="btnFolderBaru">Folder baru</button>
+        <button id="btnUnggah">Unggah file</button>
+        <button id="btnHapusBucket" class="danger">Hapus bucket</button>
+        <input id="inputFile" type="file" multiple accept=".pdf,.docx,.xlsx,.jpg,.jpeg" hidden>
+      </div>
+
+      <div id="pesan"></div>
+      <div id="dropzone">Seret file ke sini, atau klik "Unggah file"</div>
+      <div id="isi"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
